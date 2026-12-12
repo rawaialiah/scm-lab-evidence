@@ -12,15 +12,17 @@
 
 | Branch | issue-1-traceability-template |
 
-| Pull Request | To be updated |
+| Pull Request | #2 – https://github.com/rawaialiah/scm-lab-evidence/pull/2 |
 
-| Reviewer / Review Evidence | To be updated |
+| Reviewer / Review Evidence | rawaialiah – Comment review submitted on PR #2 |
 
-| Merge Result | To be updated |
+| Merge Result | Successfully merged into main |
+
+| Merge Commit | 5c1547e |
 
 | Affected Files | session2/traceability-note.md |
 
-| Verification | To be updated |
+| Verification | Confirmed the file exists on main, PR #2 was merged and Issue #1 was closed. |
 
 
 
@@ -36,13 +38,13 @@ A traceability note template was added to document the relationship between a ch
 
 
 
-\- \[ ] Issue is linked to the change.
+\- \[x] Issue is linked to the change.
 
-\- \[ ] Changes are committed to the correct branch.
+\- \[x] Changes are committed to the correct branch.
 
-\- \[ ] Pull request is linked to the Issue.
+\- \[x] Pull request is linked to the Issue.
 
-\- \[ ] Review evidence is recorded.
+\- \[x] Review evidence is recorded.
 
-\- \[ ] Changes are successfully merged into main.
+\- \[x] Changes are successfully merged into main.
 
